@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+._*
+
+# ビルド成果物
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeUserPresets.json
+compile_commands.json
+
+# CMakeをソースディレクトリで直接実行した場合の生成物
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# コンパイル結果
+*.o
+*.obj
+*.a
+*.dylib
+*.so
+*.out
+*.exe
+*.dSYM/
+# clang++ を手動実行した場合の出力（docs/setup-macos.md の例）
+main
+main.s
+
+# Qt / Qt Creator
+CMakeLists.txt.user*
+*.pro.user*
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+.qmlcache/
+.qtcreator/
+
+# エディタ（共有する設定のみ追跡する）
+# グローバル設定で .vscode が除外されていても追跡できるように戻す
+!.vscode/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.cache/
+.clangd/
+*.swp
+*~
+
+# Claude Codeの個人設定
+.claude/settings.local.json
+CLAUDE.local.md
+
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# ログ
+*.log

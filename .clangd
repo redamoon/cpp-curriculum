@@ -1,0 +1,4 @@
+# Cursorなどのclangdが参照するコンパイル情報の場所。
+# `cmake --preset debug` を実行すると生成される。
+CompileFlags:
+  CompilationDatabase: build/debug

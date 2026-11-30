@@ -1,0 +1,15 @@
+# 参考リソース
+
+- [江添亮のC++入門](https://ezoeryou.github.io/cpp-intro/)
+- [cpprefjp](https://cpprefjp.github.io/)
+- [LearnCpp](https://www.learncpp.com/)
+- [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+- [Nand to Tetris](https://www.nand2tetris.org/)
+- [Compiler Explorer](https://godbolt.org/)
+- [AtCoder](https://atcoder.jp/)
+- [Qt Documentation](https://doc.qt.io/)
+- [CMake Documentation](https://cmake.org/documentation/)
+- [GoogleTest](https://google.github.io/googletest/)
+- [LLDB](https://lldb.llvm.org/)
+- [Apple Developer](https://developer.apple.com/documentation/)
+- [コンピュータシステムの理論と実装 第2版（オライリー・ジャパン）](https://www.oreilly.co.jp/books/9784814400874/)
