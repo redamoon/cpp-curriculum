@@ -16,7 +16,7 @@ jobs:
       matrix:
         preset: [debug, sanitize]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install Ninja
         run: command -v ninja || brew install ninja
       - run: cmake --preset ${{ matrix.preset }}
