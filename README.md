@@ -34,7 +34,7 @@ ctest --preset debug
 
 | パス | 内容 |
 |---|---|
-| `docs/` | ロードマップ、環境構築、参考リソース |
+| `docs/` | ロードマップ、環境構築、[基本構文まとめ](docs/syntax/README.md)、参考リソース |
 | `lessons/` | 週ごとの学習課題 |
 | `projects/` | レッスンをまたぐ制作物 |
 | `tests/` | GoogleTestによる単体テスト |
